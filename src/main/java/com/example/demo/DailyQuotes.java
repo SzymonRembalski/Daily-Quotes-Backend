@@ -20,7 +20,6 @@ public class DailyQuotes {
 			return new CommandLineRunner() {
 				@Override
 				public void run(String... args){
-
 				}
 			};
 	}
