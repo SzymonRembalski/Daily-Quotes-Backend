@@ -21,6 +21,10 @@ public class Domain {
         this.address = address;
     }
 
+    public void setId(Integer id) {
+        this.id = id;
+    }
+
     public String getAddress() {
         return address;
     }

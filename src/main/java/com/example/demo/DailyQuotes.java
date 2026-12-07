@@ -21,9 +21,6 @@ public class DailyQuotes {
 				@Override
 				public void run(String... args){
 
-
-
-
 				}
 			};
 	}

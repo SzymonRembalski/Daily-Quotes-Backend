@@ -37,6 +37,10 @@ public class Quote {
         return content;
     }
 
+    public void setId(Integer id) {
+        this.id = id;
+    }
+
     public Domain getDomain() {
         return domain;
     }
